@@ -1,0 +1,1 @@
+"""CropSense AI configuration package."""

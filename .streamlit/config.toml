@@ -1,0 +1,18 @@
+# CropSense AI — Streamlit runtime + theme configuration.
+# Pinning the theme to "light" is essential: without it Streamlit follows the
+# visitor's operating-system dark mode and renders white text, which is
+# unreadable against the light agricultural palette used in assets/css/styles.css.
+
+[theme]
+base = "light"
+primaryColor = "#24794b"
+backgroundColor = "#f4f8f1"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#1d2e26"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+headless = true
